@@ -6,19 +6,19 @@ Espera-se portanto que os desenvolvedores voluntários que queiram ajudar sejam 
 
 Até maio de 2022, apenas um desenvolvedor havia escrito todo o código do site.
 
-### Padronização do código
+## Padronização do código
 
 Até o momento não foi seguida nenhuma padronização notoriamente usada para código em Python, o que não impede de adotarmos uma quando acharmos necessário, como a [PEP8](https://peps.python.org/pep-0008/). O estilo usado até aqui foi de indentar sempre com 4 espaços (sem TAB) e de priorizar o português em nomes de variáveis, funções, classes e atributos, visando facilitar a compreensão por colaboradores que não sejam fluentes na língua inglesa.
 
-### Idiomas
+## Idiomas
 
 Como até o momento o site é voltado apenas para usuários de língua portuguesa, não houve internacionalização do código. Ao usar novos módulos de terceiros, deve-se ter a preocupação de garantir que todo conteúdo novo (mensagens, templates) tenham tradução para o português. No caso do django-allauth, que possui bastante conteúdo exibido aos usuários, optou-se por criar um app fantoche chamado "trans" apenas para customizar e completar traduções deste módulo.
 
-### Migrações
+## Migrações
 
 Como não há mais de uma instância em produção do site, nunca houve a preocupação de incluir migrações dos modelos no github. Ou seja, quando um colaborador atualizar sua cópia local do código, se houver alterações em modelos será preciso gerar e migrar o esquema de dados localmente. Caso haja alguma instrução muito específica relacionada a migrações, espera-se que o grupo ativo de desenvolvedores seja avisado sobre isso por quem fez a alteração. Se for necessário digitar valores default ao gerar migrações sem que haja nenhuma instrução prévia, pode-se usar simplesmente '', None ou qualquer outro valor.
 
-### Testes
+## Testes
 
 Não há testes para o código. Trata-se de uma lacuna grave que deve ser preenchida no futuro. Caso alguém se anime, essa é uma tarefa grande e importante a ser realizada, e uma boa oportunidade de se familiarizar com todo o código e funcionalidade do site.
 
