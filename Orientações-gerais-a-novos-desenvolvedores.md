@@ -1,4 +1,4 @@
-## Premissas
+## Contexto e premissas
 
 O site voluntarios.com.br foi criado sem a pretensão de ter seu código reutilizado por outros sites, ou mesmo de ter réplicas instaladas em outros contextos (ex: em outras regiões ou países). Isso até pode acontecer no futuro, mas a realidade hoje é a de ter um único site rodando aqui no Brasil, mantido por um único grupo de pessoas, com cobertura nacional. O foco do site é estimular o trabalho voluntário em entidades beneficentes que atuam no Brasil.
 
