@@ -20,6 +20,6 @@ Como não há mais de uma instância em produção do site, nunca houve a preocu
 
 ## Testes
 
-Não há testes para o código. Trata-se de uma lacuna grave que deve ser preenchida no futuro. Caso alguém se anime, essa é uma tarefa grande e importante a ser realizada, e uma boa oportunidade de se familiarizar com todo o código e funcionalidade do site.
+Não há testes para o código. Trata-se de uma lacuna significativa que deve ser preenchida no futuro. Caso alguém se anime, essa é uma tarefa grande e importante a ser realizada, e uma boa oportunidade de se familiarizar com todo o código e funcionalidade do site.
 
 
