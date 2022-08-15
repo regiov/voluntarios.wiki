@@ -4,9 +4,9 @@ O site possui um modelo de dados próprio para armazenar dados de usuários (mod
 
 ```mermaid
   erDiagram user;
-    Usuario ||--o| Voluntario;
-    Usuario ||--o{ VinculoEntidade;
-    Entidade ||--o{ VinculoEntidade;
+    Usuario||--o|Voluntario;
+    Usuario||--o{VinculoEntidade;
+    Entidade||--o{VinculoEntidade;
 ```
 
 Este arranjo permite as seguintes situações:
