@@ -3,10 +3,10 @@
 O site possui um modelo de dados próprio para armazenar dados de usuários (modelo ``Usuario``). Usuários devem ser entendidos aqui como pessoas físicas. O cadastro de usuário é o mais simples possível, basicamente envolvendo nome e e-mail. Ele precede outros cadastros mais específicos, como o de voluntário e o de entidade. Ou seja, para se cadastrar como voluntário, é preciso antes ter um cadastro de usuário. Para cadastrar uma entidade, também é preciso antes se cadastrar como usuário. O modelo ``Voluntario`` na verdade possui uma relação de um para um com ``Usuario``, devendo ser visto como "perfil de voluntário". Ou seja, todo usuário pode ou não ter um perfil de voluntário cadastrado no site. Usuários também podem ser responsáveis por uma ou mais entidades cadastradas no site, relação que é capturada pelo modelo ``VinculoEntidade``.
 
 ```mermaid
-  erDiagram user;
-    Usuario||--o|Voluntario;
-    Usuario||--o{VinculoEntidade;
-    Entidade||--o{VinculoEntidade;
+  flowchart TD;
+    Usuario -- 1-0 --> Voluntario;
+    Usuario -- 1-N --> VinculoEntidade;
+    Entidade -- 1-N --> VinculoEntidade;
 ```
 
 Este arranjo permite as seguintes situações:
