@@ -2,8 +2,8 @@ Qualquer alteração em código que possa afetar a funcionalidade de login por r
 
 - Usuário sem cadastro no Voluntários faz o cadastro via rede social sem estar logado na rede social.
 - Usuário sem cadastro no Voluntários faz o cadastro via rede social já estando logado na rede social.
-- Usuário com cadastro no Voluntários sem vínculo com a rede social faz login via rede social sem estar logado na rede social.
-- Usuário com cadastro no Voluntários sem vínculo com a rede social faz login via rede social já estando logado na rede social.
+- Usuário com cadastro no Voluntários sem vínculo com a rede social entra via rede social sem estar logado na rede social.
+- Usuário com cadastro no Voluntários sem vínculo com a rede social entra via rede social já estando logado na rede social.
 - Usuário com cadastro no Voluntários já com vínculo com a rede social faz login via rede social sem estar logado na rede social.
 - Usuário com cadastro no Voluntários já com vínculo com a rede social faz login via rede social já estando logado na rede social.
 
