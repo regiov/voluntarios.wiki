@@ -8,7 +8,7 @@ Quando o site foi originalmente criado no fim do século passado, parece que hou
 
 Tecnicamente, não há hoje como distinguir entre os casos (1) e (2). Em ambos, o campo "importado" é verdadeiro, pois o mesmo foi criado para distinguir entre cadastros novos feitos pelo site em contraposição aos cadastros vindos do sistema antigo. Ou seja, somente no caso (3) o campo "importado" é falso. Da mesma forma os campos "data_cadastro" e "ultima_atualizacao" só passaram a ser preenchidos no sistema atual. Todas as entidades vindas do sistema antigo possuem "data_cadastro" com valor nulo.
 
-## Atualização e gerenciamento de cadastros
+## Atualização de cadastros
 
 Antes de 2019, qualquer atualização em cadastro de entidade era feita via internamente por alguém do Voluntários. Somente a partir desta data os usuários responsáveis pelo cadastro de entidades (caso 3) ficavam "vinculados" a ela no banco de dados e assim passaram a ter a possibilidade de atualizar seus dados ao longo do tempo. Nessa transição, para as entidades antigas (casos 1 e 2) foi criado um mecanismo automático permitindo a qualquer usuário vincular-se a ela - desde que tenha acesso à caixa postal do e-mail da entidade. Isso ainda hoje pode ser feito clicando-se no botão "gerenciar cadastro de entidade" quando a entidade possui um e-mail e não tem ninguém responsável por ela no sistema. Tivemos vários casos em que isso foi feito, ou seja, algumas entidades "órfãs" passaram a ter uma pessoa responsável. Tecnicamente, para saber se uma entidade possui ou não alguém responsável, basta inspecionar a tabela "VinculoEntidade", que é quem relaciona usuários a entidades.
 
@@ -30,4 +30,11 @@ A funcionalidade de emitir e gerenciar termos de adesão de trabalho voluntário
 
 Outra forma de monitorar a atividade de uma entidade seria pela última data de login de um dos responsáveis por ela, mas não teríamos como saber o motivo do login, pois o usuário também pode ser um voluntário, além de poder estar vinculado a mais de uma entidade.
 
+É bom observar que talvez a atividade mais importante de uma entidade no sistema ainda não está implementada: anúncio de vagas de trabalho voluntário. Quando essa funcionalidade estiver disponível, teremos como saber se a entidade possui vagas em aberto e, se não possuir, quando foi feito o último anúncio.
+
+## Monitoramento da situação da entidade no mundo real
+
+Em meados de 2021 passamos a utilizar um serviço que retorna a situação cadastral de uma entidade perante a receita federal a partir do seu CNPJ. Essa verificação é feita a cada 3 meses para cada entidade. O resultado do status atual fica armazenado em campos na própria tabela "Entidade", e quando há alguma mudança, o histórico fica armazenado na tabela "HistoricoStatusCnpj". As possíveis situações na receita federal são: BAIXADA, SUSPENSA, INAPTA, ATIVA. E há também a chamada "situação especial" que pode indicar uma INTERVENCAO. Todas as entidades com problema na receita (status diferente de ATIVA) podem ser consultadas no painel de controle do Voluntários para que possamos tomar alguma providência em relação ao seu cadastro no sistema. A limitação deste mecanismo é que muitas entidades não possuem CNPJ cadastrado.
+
+## Estratégia para gerenciamento de cadastros
 
