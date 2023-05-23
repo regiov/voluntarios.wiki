@@ -12,9 +12,13 @@ Tecnicamente, não há hoje como distinguir entre os casos (1) e (2). Em ambos, 
 
 Antes de 2019, qualquer atualização em cadastro de entidade era feita via internamente por alguém do Voluntários. Somente a partir desta data os usuários responsáveis pelo cadastro de entidades (caso 3) ficavam "vinculados" a ela no banco de dados e assim passaram a ter a possibilidade de atualizar seus dados ao longo do tempo. Nessa transição, para as entidades antigas (casos 1 e 2) foi criado um mecanismo automático permitindo a qualquer usuário vincular-se a ela - desde que tenha acesso à caixa postal do e-mail da entidade. Isso ainda hoje pode ser feito clicando-se no botão "gerenciar cadastro de entidade" quando a entidade possui um e-mail e não tem ninguém responsável por ela no sistema. Tivemos vários casos em que isso foi feito, ou seja, algumas entidades "órfãs" passaram a ter uma pessoa responsável. Tecnicamente, para saber se uma entidade possui ou não alguém responsável, basta inspecionar a tabela "VinculoEntidade", que é quem relaciona usuários a entidades.
 
+Quando foi lançada a funcionalidade de poder vincular-se a uma entidade "órfã", fizemos uma mala direta para as entidades antigas dando instruções de como proceder. O problema é que muitas entidades sequer possuíam e-mail cadastrado; e as que possuíam e-mail, muitos estavam desatualizados. Essa situação motivou a criação de uma força tarefa para descobrir o e-mail de entidades sem e-mail e entrar em contato com elas. Mesmo assim, ainda hoje temos várias entidades sem e-mail, e muitas com e-mail quebrado.
+
+## Monitoramento de atividades da entidade
+
 Hoje, existem 3 tipos de atividade que uma pessoa ligada a uma entidade pode desempenhar no sistema:
 
-1. Atualizar o cadastro (e-mail, descrição, redes sociais, etc.)
+1. Atualizar o cadastro (e-mail, descrição, redes sociais, doações aceitas, etc.)
 2. Buscar voluntários
 3. Gerenciar termos de adesão de trabalho voluntário
 
@@ -23,5 +27,7 @@ A atualização de cadastro é algo bastante esporádico, não sendo portanto um
 A busca por voluntários não é uma atividade sendo monitorada hoje. Poderíamos até criar um campo para armazenar a data da última busca por voluntários feita por uma entidade, mas se o usuário logado estiver vinculado a mais de uma entidade não teremos como saber para qual entidade está sendo feita a busca.
 
 A funcionalidade de emitir e gerenciar termos de adesão de trabalho voluntário ainda é pouquíssimo usada, mas seu uso pode ser monitorado buscando os termos emitidos pela entidade juntamente com a respectiva data de emissão.
+
+Outra forma de monitorar a atividade de uma entidade seria pela última data de login de um dos responsáveis por ela, mas não teríamos como saber o motivo do login, pois o usuário também pode ser um voluntário, além de poder estar vinculado a mais de uma entidade.
 
 
