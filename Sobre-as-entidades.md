@@ -6,7 +6,7 @@ Quando o site foi originalmente criado no fim do século passado, parece que hou
 2. Solicitação de cadastro via formulário (até o final de 2017)
 3. Cadastro feito diretamente no site (a partir do início de 2019)
 
-Tecnicamente, não há hoje como distinguir entre os casos (1) e (2). Em ambos, o campo "importado" é verdadeiro, pois o mesmo foi criado para distinguir entre cadastros novos feitos pelo site em contraposição aos cadastros vindos do sistema antigo. Ou seja, somente no caso (3) o campo "importado" é falso. Da mesma forma o campo "data_cadastro" só passou a ser preenchido no sistema atual. Todas as entidades vindas do sistema antigo possuem "data_cadastro" com valor nulo.
+Tecnicamente, não há hoje como distinguir entre os casos (1) e (2). Em ambos, o campo "importado" é verdadeiro, pois o mesmo foi criado para distinguir entre cadastros novos feitos pelo site em contraposição aos cadastros vindos do sistema antigo. Ou seja, somente no caso (3) o campo "importado" é falso. Da mesma forma os campos "data_cadastro" e "ultima_atualizacao" só passaram a ser preenchidos no sistema atual. Todas as entidades vindas do sistema antigo possuem "data_cadastro" com valor nulo.
 
 ## Atualização e gerenciamento de cadastros
 
