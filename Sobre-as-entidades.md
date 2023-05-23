@@ -11,3 +11,17 @@ Tecnicamente, não há hoje como distinguir entre os casos (1) e (2). Em ambos, 
 ## Atualização e gerenciamento de cadastros
 
 Antes de 2019, qualquer atualização em cadastro de entidade era feita via internamente por alguém do Voluntários. Somente a partir desta data os usuários responsáveis pelo cadastro de entidades (caso 3) ficavam "vinculados" a ela no banco de dados e assim passaram a ter a possibilidade de atualizar seus dados ao longo do tempo. Nessa transição, para as entidades antigas (casos 1 e 2) foi criado um mecanismo automático permitindo a qualquer usuário vincular-se a ela - desde que tenha acesso à caixa postal do e-mail da entidade. Isso ainda hoje pode ser feito clicando-se no botão "gerenciar cadastro de entidade" quando a entidade possui um e-mail e não tem ninguém responsável por ela no sistema. Tivemos vários casos em que isso foi feito, ou seja, algumas entidades "órfãs" passaram a ter uma pessoa responsável. Tecnicamente, para saber se uma entidade possui ou não alguém responsável, basta inspecionar a tabela "VinculoEntidade", que é quem relaciona usuários a entidades.
+
+Hoje, existem 3 tipos de atividade que uma pessoa ligada a uma entidade pode desempenhar no sistema:
+
+1. Atualizar o cadastro (e-mail, descrição, redes sociais, etc.)
+2. Buscar voluntários
+3. Gerenciar termos de adesão de trabalho voluntário
+
+A atualização de cadastro é algo bastante esporádico, não sendo portanto uma forma muito efetiva de monitorar a atuação de uma entidade no site. De qualquer forma, é possível detectar esse tipo de atividade através do campo "ultima_atualizacao", e inclusive o formulário de busca de entidades até oferece um critério de busca baseado na data da última data de atualização cadastral, excluindo dos resultados entidades antigas e potencialmente com dados mais desatualizados.
+
+A busca por voluntários não é uma atividade sendo monitorada hoje. Poderíamos até criar um campo para armazenar a data da última busca por voluntários feita por uma entidade, mas se o usuário logado estiver vinculado a mais de uma entidade não teremos como saber para qual entidade está sendo feita a busca.
+
+A funcionalidade de emitir e gerenciar termos de adesão de trabalho voluntário ainda é pouquíssimo usada, mas seu uso pode ser monitorado buscando os termos emitidos pela entidade juntamente com a respectiva data de emissão.
+
+
