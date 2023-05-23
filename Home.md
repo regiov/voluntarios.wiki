@@ -4,4 +4,6 @@ Wiki do Voluntários
 
 ### [Modelo de dados](Modelo-de-dados)
 
+### [Sobre as entidades](Sobre-as-entidades)
+
 ### [Login por redes sociais](Login-por-redes-sociais)
