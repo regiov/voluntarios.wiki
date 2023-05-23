@@ -6,7 +6,7 @@ Quando o site foi originalmente criado no fim do século passado, parece que hou
 2. Solicitação de cadastro via formulário
 3. Cadastro feito diretamente no site
 
-Tecnicamente, não há hoje como distinguir entre os casos (1) e (2). Em ambos os casos o campo "importado" é verdadeiro. No caso (3) o campo "importado" é falso.
+Tecnicamente, não há hoje como distinguir entre os casos (1) e (2). Em ambos o campo "importado" é verdadeiro. Somente no caso (3) o campo "importado" é falso.
 
 ## Atualização e gerenciamento de cadastros
 
