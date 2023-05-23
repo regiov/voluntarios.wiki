@@ -38,7 +38,7 @@ Em meados de 2021 passamos a utilizar um serviço que retorna a situação cadas
 
 ## Estratégia para gerenciamento de cadastros
 
-Ações quanto à situação na receita federal:
+### Ações quanto à situação na receita federal
 
 * BAIXADA
     * Extinção Por Encerramento Liquidação Voluntária -> rejeitar cadastro
@@ -55,3 +55,13 @@ Ações quanto à situação na receita federal:
     * INEXISTENTE DE FATO -> rejeitar cadastro
 
 Obs: a rejeição de cadastro mantém a entidade no sistema, porém ela fica invisível aos usuários
+
+### Ações com base em feedback de usuários
+
+Como funcionaria e que tipo de feedback? Botão "Reportar problema no cadastro" na página da entidade? O que deveria ser exibido na janela?
+
+Que dados adicionais poderíamos exibir na página das entidades para ajudar os usuários a entender a situação daquela entidade?
+
+### Ações com base em mala direta
+
+Envio periódico de e-mails a entidades que estejam na condição ...(?) pedindo para confirmarem se desejam permanecer no sistema?
