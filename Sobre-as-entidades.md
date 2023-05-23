@@ -41,18 +41,18 @@ Em meados de 2021 passamos a utilizar um serviço que retorna a situação cadas
 ### Ações quanto à situação na receita federal
 
 * BAIXADA
-    * Extinção Por Encerramento Liquidação Voluntária -> rejeitar cadastro
-    * INCORPORACAO -> rejeitar cadastro
-    * Inaptidão -> rejeitar cadastro
+    * Extinção Por Encerramento Liquidação Voluntária -> **rejeitar cadastro**
+    * INCORPORACAO -> **rejeitar cadastro**
+    * Inaptidão -> **rejeitar cadastro**
 * SUSPENSA
     * Interrupção Temporária Das Atividades -> manter como está
-    * SOLICITACAO BAIXA INDEFERIDA -> rejeitar cadastro, pois já pediu baixa
-    * Pedido De Baixa Indeferida -> rejeitar cadastro, pois já pediu baixa
+    * SOLICITACAO BAIXA INDEFERIDA -> **rejeitar cadastro**, pois já pediu baixa
+    * Pedido De Baixa Indeferida -> **rejeitar cadastro**, pois já pediu baixa
     * INCONSISTENCIA CADASTRAL -> manter como está
 * INAPTA
     * OMISSÃO DE DECLARAÇÕES -> manter como está
     * Localização Desconhecida -> ?
-    * INEXISTENTE DE FATO -> rejeitar cadastro
+    * INEXISTENTE DE FATO -> **rejeitar cadastro**
 
 Obs: a rejeição de cadastro mantém a entidade no sistema, porém ela fica invisível aos usuários
 
