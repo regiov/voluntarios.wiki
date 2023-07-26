@@ -29,7 +29,7 @@ Como não há mais de uma instância em produção do site, nunca houve a preocu
 
 ## Estilos (CSS)
 
-Todos os arquivos de estilos usados no site possuem uma versão como parte do nome. Sempre que for necessário alterar qualquer coisa em algum desses arquivos, faça uma cópia dele, altere o que for necessário, e mude o nome para uma nova versão. Essa estratégia visa forçar os navegadores a sempre usar a versão mais atual de estilos, evitando que os navegadores continuem usando alguma versão armazenada em cache.
+Todos os arquivos de estilos usados no site possuem uma versão como parte do nome. Sempre que for necessário alterar qualquer coisa em algum desses arquivos, faça uma cópia dele, altere o que for necessário, e mude o nome para uma nova versão. Essa estratégia visa forçar os navegadores a sempre usar a versão mais atual de estilos, evitando que os navegadores continuem usando alguma versão armazenada em cache. Ao criar um novo arquivo, lembre de alterar o respectivo link no template base.
 
 ## Testes
 
