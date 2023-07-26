@@ -27,6 +27,10 @@ Como até o momento o site é voltado apenas para usuários de língua portugues
 
 Como não há mais de uma instância em produção do site, nunca houve a preocupação de incluir migrações dos modelos no github. Ou seja, quando um colaborador atualizar sua cópia local do código, se houver alterações em modelos será preciso gerar e migrar o esquema de dados localmente. Caso haja alguma instrução muito específica relacionada a migrações, espera-se que o grupo ativo de desenvolvedores seja avisado sobre isso por quem fez a alteração. Se for necessário digitar valores default ao gerar migrações sem que haja nenhuma instrução prévia, pode-se usar simplesmente '', None ou qualquer outro valor.
 
+## Estilos (CSS)
+
+Todos os arquivos de estilos usados no site possuem uma versão como parte do nome. Sempre que for necessário alterar qualquer coisa em algum desses arquivos, faça uma cópia dele, altere o que for necessário, e mude o nome para uma nova versão. Essa estratégia visa forçar os navegadores a sempre usar a versão mais atual de estilos, evitando que os navegadores continuem usando alguma versão armazenada em cache.
+
 ## Testes
 
 Recentemente foram criados alguns testes unitários, mas sua cobertura ainda é bastante limitada. Essa é uma tarefa em que precisamos de bastante ajuda, e é uma boa oportunidade de se familiarizar com todo o código e funcionalidade do site.
