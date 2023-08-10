@@ -4,7 +4,7 @@ Espaço reservado para planejar e discutir novos desenvolvimentos.
 
 ### Considerações
 
-Toda vaga busca uma ou mais pessoas para desempenhar uma ou mais atividades dentro da entidade. Cada atividade tem um propósito dentro de um contexto maior, seja ele um projeto, uma iniciativa, uma solução (que nome genérico poderíamos dar a isso??), algo que vai de alguma forma contribuir direta ou indiretamente para que a entidade cumpra sua missão, entregando algum produto, serviço, benefício ou valor à sociedade.
+Toda vaga busca uma ou mais pessoas para desempenhar uma ou mais atividades dentro da entidade. Cada atividade tem um propósito dentro de um contexto maior, seja ele um projeto, uma iniciativa, uma solução (que nome genérico poderíamos dar a isso??), algo que vai de alguma forma contribuir direta ou indiretamente para que a entidade cumpra sua missão, entregando algum produto, serviço, benefício ou valor à sociedade. E cada projeto ou iniciativa pode ter caráter pontual ou contínuo.
 
 ### Exemplo
 
@@ -25,3 +25,13 @@ Um dos serviços oferecidos pelo Voluntários é o "Clipping de notícias". Ou s
     arte ----> revisao;
     revisao ----> postagem
 ```
+Para cada atividade podemos pensar nos seguintes atributos:
+
+* Nome
+* Descrição (o que deve ser feito)
+* Instruções/Orientações
+* Quantidade de pessoas necessárias
+* Requisitos (habilidades?) necessários para desempenhar a atividade
+* Outras características desejáveis para desempenhar a atividade
+* Áreas de trabalho normalmente relacionadas ao desempenho deste tipo de atividade
+
