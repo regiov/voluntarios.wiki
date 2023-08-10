@@ -48,5 +48,17 @@ Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de te
     AreaTrabalho -- 1-N --> AreaDeTrabalhoDeAtividade;
     Atividade -- 1-N --> AnuncioVaga
     Atividade -- 1-N --> AlocacaoRecursoHumanoEmAtividade
-    Voluntario/Usuario -- 1-N --> AlocacaoRecursoHumanoEmAtividade
+    Voluntario -- 1-N --> AlocacaoRecursoHumanoEmAtividade
+    AnuncioVaga -- 1-N --> Inscricao
+    Voluntario -- 1-N --> Inscricao
 ```
+
+### Dúvidas
+
+E se algum dia quiserem usar uma ferramenta como essa mesclando trabalho voluntário com trabalho remunerado? Será que deveríamos associar a "alocação de recurso humano em atividade" com usuário ao invés de voluntário? Ou seria melhor manter assim, bastando que a pessoa remunerada cadastre um perfil de voluntário no sistema?
+
+Quais seriam os modelos ou etapas seguintes à inscrição em anúncio de vaga? O que o sistema poderia oferecer para gerenciar a seleção de candidatos?
+
+Existe API do Google para poder vincular formulário de seleção a um anúncio de vaga?
+
+Ao invés de anúncio de vaga, não seria mais correto chamar de "Processo seletivo"? E talvez um processo seletivo é que possa ter um ou mais anúncios?
