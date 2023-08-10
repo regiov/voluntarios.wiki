@@ -42,6 +42,7 @@ Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de te
 
 ```mermaid
   flowchart TD;
+    Entidade -- 1-N --> Projeto;
     Projeto -- 1-N --> Atividade;
     Atividade -- 0-N --> Atividade;
     Atividade -- 1-N --> AreaDeTrabalhoDeAtividade;
@@ -57,9 +58,14 @@ Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de te
 
 ### Dúvidas
 
-E se algum dia quiserem usar uma ferramenta como essa mesclando trabalho voluntário com trabalho remunerado? Será que deveríamos associar a "alocação de recurso humano em atividade" com usuário ao invés de voluntário? Ou seria melhor manter assim, bastando que a pessoa remunerada cadastre um perfil de voluntário no sistema?
-
 Quais seriam os modelos ou etapas seguintes à inscrição em processo seletivo? O que o sistema poderia oferecer para gerenciar a seleção de candidatos?
 
 Existe API do Google para poder vincular formulário de seleção a um anúncio de vaga?
 
+E agora ativando o "modo viagem":
+
+E se algum dia quiserem usar uma ferramenta como essa mesclando trabalho voluntário com trabalho remunerado? Será que deveríamos associar a "alocação de recurso humano em atividade" com usuário ao invés de voluntário? Ou seria melhor manter assim, bastando que a pessoa remunerada cadastre um perfil de voluntário no sistema?
+
+"Modo viagem turbo++":
+
+E se algum dia quisermos possibilitar projetos envolvendo mais de uma entidade??
