@@ -35,3 +35,4 @@ Para cada atividade podemos pensar nos seguintes atributos:
 * Outras características desejáveis para desempenhar a atividade
 * Áreas de trabalho normalmente relacionadas ao desempenho deste tipo de atividade
 
+Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de ter mais pessoas desempenhando determinada atividade. Portanto não haveria um modelo (tabela) "vaga". Poderíamos ter sim um modelo "Anúncio de vaga", relacionado a uma ou mais atividades, sendo que cada atividade poderia gerar mais de um anúncio ao longo do tempo.
