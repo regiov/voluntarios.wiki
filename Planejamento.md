@@ -36,7 +36,7 @@ Para cada atividade podemos pensar nos seguintes atributos:
 * Local de trabalho (remoto ou não)
 * Áreas de trabalho normalmente relacionadas ao desempenho deste tipo de atividade
 
-Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de ter mais pessoas desempenhando determinada atividade. Portanto não haveria um modelo (tabela) "vaga". Poderíamos ter sim um modelo "Anúncio de vaga", relacionado a uma ou mais atividades, sendo que cada atividade poderia gerar mais de um anúncio ao longo do tempo. Inclusive muitos atributos do anúncio poderiam ser tirados de atributos da atividade (requisitos, áreas de trabalho associadas, o que será feito, etc.).
+Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de ter mais pessoas desempenhando determinada atividade. Portanto não haveria um modelo (tabela) "vaga". Poderíamos ter sim um modelo "Processo seletivo", relacionado a uma ou mais atividades, sendo que cada atividade poderia gerar mais de um processo seletivo ao longo do tempo. E cada processo seletivo poderia gerar mais de um "anúncio de vaga". Inclusive muitos atributos do anúncio poderiam ser tirados de atributos da atividade (requisitos, áreas de trabalho associadas, o que será feito, etc.).
 
 ### Modelo de dados
 
@@ -46,19 +46,20 @@ Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de te
     Atividade -- 0-N --> Atividade;
     Atividade -- 1-N --> AreaDeTrabalhoDeAtividade;
     AreaTrabalho -- 1-N --> AreaDeTrabalhoDeAtividade;
-    Atividade -- 1-N --> AnuncioVaga
+    Atividade -- 1-N --> ProcessoSeletivo
     Atividade -- 1-N --> AlocacaoRecursoHumanoEmAtividade
     Voluntario -- 1-N --> AlocacaoRecursoHumanoEmAtividade
-    AnuncioVaga -- 1-N --> Inscricao
-    Voluntario -- 1-N --> Inscricao
+    ProcessoSeletivo -- 1-N --> AnuncioVaga
+    ProcessoSeletivo -- 1-N --> InscricaoEmProcessoSeletivo
+    AnuncioVaga -- 0-N --> InscricaoEmProcessoSeletivo
+    Voluntario -- 1-N --> InscricaoEmProcessoSeletivo
 ```
 
 ### Dúvidas
 
 E se algum dia quiserem usar uma ferramenta como essa mesclando trabalho voluntário com trabalho remunerado? Será que deveríamos associar a "alocação de recurso humano em atividade" com usuário ao invés de voluntário? Ou seria melhor manter assim, bastando que a pessoa remunerada cadastre um perfil de voluntário no sistema?
 
-Quais seriam os modelos ou etapas seguintes à inscrição em anúncio de vaga? O que o sistema poderia oferecer para gerenciar a seleção de candidatos?
+Quais seriam os modelos ou etapas seguintes à inscrição em processo seletivo? O que o sistema poderia oferecer para gerenciar a seleção de candidatos?
 
 Existe API do Google para poder vincular formulário de seleção a um anúncio de vaga?
 
-Ao invés de anúncio de vaga, não seria mais correto chamar de "Processo seletivo"? E talvez um processo seletivo é que possa ter um ou mais anúncios?
