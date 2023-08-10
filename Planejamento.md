@@ -33,6 +33,20 @@ Para cada atividade podemos pensar nos seguintes atributos:
 * Quantidade de pessoas necessárias
 * Requisitos (habilidades?) necessários para desempenhar a atividade
 * Outras características desejáveis para desempenhar a atividade
+* Local de trabalho (remoto ou não)
 * Áreas de trabalho normalmente relacionadas ao desempenho deste tipo de atividade
 
 Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de ter mais pessoas desempenhando determinada atividade. Portanto não haveria um modelo (tabela) "vaga". Poderíamos ter sim um modelo "Anúncio de vaga", relacionado a uma ou mais atividades, sendo que cada atividade poderia gerar mais de um anúncio ao longo do tempo. Inclusive muitos atributos do anúncio poderiam ser tirados de atributos da atividade (requisitos, áreas de trabalho associadas, o que será feito, etc.).
+
+### Modelo de dados
+
+```mermaid
+  flowchart TD;
+    Projeto -- 1-N --> Atividade;
+    Atividade -- 0-N --> Atividade;
+    Atividade -- 1-N --> AreaDeTrabalhoAtividade;
+    AreaTrabalho -- 1-N --> AreaDeTrabalhoAtividade;
+    Atividade -- 1-N --> AnuncioVaga
+    Atividade -- 1-N --> AlocacaoRecursoHumanoEmAtividade
+    Voluntario -- 1-N --> AlocacaoRecursoHumanoEmAtividade
+```
