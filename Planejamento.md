@@ -72,6 +72,7 @@ E se algum dia quisermos possibilitar projetos envolvendo mais de uma entidade??
 
 ### Etapas de implementação
 
+* Criar novo branch aqui no repositório principal para trabalhar nesse conjunto grande de alterações.
 * Criar um novo item no menu lateral interno da entidade chamado "Iniciativas" (ou projetos), com página própria exibindo uma lista de iniciativas cadastradas e com possibilidade de cadastro, edição e remoção de iniciativas (procurar seguir mesmo estilo do menu "termos de adesão").
 * Permitir o cadastramento de atividades em cada projeto. Pensar na melhor forma de fazer isso... (possibilidade de usar o mermaid, assim como o github, para ter uma visão de diagrama das atividades).
 * Criar um novo item no menu lateral interno da entidade chamado "Processos seletivos", com página própria exibindo uma lista de processos seletivos cadastrados e com possibilidade de cadastro, edição e remoção de processos seletivos (procurar seguir mesmo estilo do menu "termos de adesão").
