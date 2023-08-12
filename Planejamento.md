@@ -69,3 +69,13 @@ E se algum dia quiserem usar uma ferramenta como essa mesclando trabalho volunt�
 "Modo viagem turbo++":
 
 E se algum dia quisermos possibilitar projetos envolvendo mais de uma entidade??
+
+### Etapas de implementação
+
+* Criar um novo item no menu lateral interno da entidade chamado "Iniciativas" (ou projetos), com página própria exibindo uma lista de iniciativas cadastradas e com possibilidade de cadastro, edição e remoção de iniciativas (procurar seguir mesmo estilo do menu "termos de adesão").
+* Permitir o cadastramento de atividades em cada projeto. Pensar na melhor forma de fazer isso... (possibilidade de usar o mermaid, assim como o github, para ter uma visão de diagrama das atividades).
+* Criar um novo item no menu lateral interno da entidade chamado "Processos seletivos", com página própria exibindo uma lista de processos seletivos cadastrados e com possibilidade de cadastro, edição e remoção de processos seletivos (procurar seguir mesmo estilo do menu "termos de adesão").
+* Permitir o cadastramento de anúncios de vaga em cada processo seletivo. Pensar na melhor forma de fazer isso...
+* Pensar na melhor forma de gerenciar as inscrições em processos seletivos.
+* Criar nova página para buscar vagas no menu principal "Voluntários", permitindo que voluntários se inscrevam nelas.
+* ...
