@@ -44,7 +44,8 @@ Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de te
   flowchart TD;
     Entidade -- 1-N --> Projeto;
     Projeto -- 1-N --> Atividade;
-    Atividade -- 0-N --> Atividade;
+    Atividade -- 1-Na --> DependenciaEntreAtividades;
+    Atividade -- 1-Nb --> DependenciaEntreAtividades;
     Atividade -- 1-N --> AreaDeTrabalhoDeAtividade;
     AreaTrabalho -- 1-N --> AreaDeTrabalhoDeAtividade;
     Atividade -- 1-N --> ProcessoSeletivo
