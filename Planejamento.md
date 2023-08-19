@@ -57,6 +57,18 @@ Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de te
     Voluntario -- 1-N --> InscricaoEmProcessoSeletivo
 ```
 
+Ideias iniciais:
+
+class Iniciativa(models.Model):
+    id = models.AutoField(primary_key=True)
+    entidade = models.ForeignKey(Entidade, on_delete=models.CASCADE)
+    titulo = models.CharField(u'Título', max_length=200)
+    descricao = models.TextField(u'Descrição', null=True, blank=True)
+    inicio = models.DateField(u'Data estimada de início', null=True, blank=True)
+    fim = models.DateField(u'Data estimada de término', null=True, blank=True)
+    # incluir máquina de estados com django-fsm e django-fsm-log? Estados: em elaboração, em andamento, encerrada.
+    # incluir noção de área/departamento de entidade? (Ex: iniciativas da área de TI, comunicação, etc.) Pensar melhor nisso..
+
 ### Dúvidas
 
 Quais seriam os modelos ou etapas seguintes à inscrição em processo seletivo? O que o sistema poderia oferecer para gerenciar a seleção de candidatos?
