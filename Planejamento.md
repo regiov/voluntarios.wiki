@@ -48,7 +48,7 @@ Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de te
     Atividade -- 1-Nb --> DependenciaEntreAtividades;
     Atividade -- 1-N --> AreaDeTrabalhoDeAtividade;
     AreaTrabalho -- 1-N --> AreaDeTrabalhoDeAtividade;
-    Atividade -- 1-N --> ProcessoSeletivo
+    Atividade -- 0-N --> ProcessoSeletivo
     Atividade -- 1-N --> AlocacaoRecursoHumanoEmAtividade
     Voluntario -- 1-N --> AlocacaoRecursoHumanoEmAtividade
     ProcessoSeletivo -- 1-N --> AnuncioVaga
@@ -59,7 +59,7 @@ Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de te
 
 Ideias iniciais:
 
-``
+```
     class Iniciativa(models.Model):
         id = models.AutoField(primary_key=True)
         entidade = models.ForeignKey(Entidade, on_delete=models.CASCADE)
@@ -69,7 +69,7 @@ Ideias iniciais:
         fim = models.DateField(u'Data estimada de término', null=True, blank=True)
         # incluir máquina de estados com django-fsm e django-fsm-log? Estados: em elaboração, em andamento, encerrada.
         # incluir noção de área/departamento de entidade? (Ex: iniciativas da área de TI, comunicação, etc.) Pensar melhor nisso..
-``
+```
 
 ### Dúvidas
 
