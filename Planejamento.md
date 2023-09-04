@@ -57,7 +57,30 @@ Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de te
     Voluntario -- 1-N --> InscricaoEmProcessoSeletivo
 ```
 
-Ideias iniciais:
+### Máquina de estados de processo seletivo
+
+```mermaid
+  flowchart TD;
+    em_elaboracao("em elaboração");
+    aguardando_aprovacao("aguardando aprovação");
+    aguardando_publicacao("aguardando publicação");
+    aberto_a_inscricoes("aberto a inscrições");
+    aguardando_selecao("aguardando seleção");
+    inexistente -- novo --> em_elaboracao;
+    em_elaboracao -- submetido --> aguardando_aprovacao;
+    em_elaboracao ---> cancelado;
+    aguardando_aprovacao -- aprovado com data de início passada --> aberto_a_inscricoes;
+    aguardando_aprovacao -- aprovado com data de início futura --> aguardando_publicacao;
+    aguardando_aprovacao ---> cancelado;
+    aguardando_publicacao -- data de início passada --> aberto_a_inscricoes;
+    aguardando_publicacao ---> cancelado;
+    aberto_a_inscricoes -- data limite passada --> aguardando_selecao;
+    aberto_a_inscricoes ---> cancelado;
+    aguardando_selecao -- seleção realizada --> concluído;
+    aberto_a_inscricoes -- seleção realizada sem data limite --> concluído;
+    aguardando_selecao ---> cancelado;
+```
+Rascunhos de modelos:
 
 ```
     class Iniciativa(models.Model):
