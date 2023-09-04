@@ -51,7 +51,6 @@ Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de te
     Atividade -- 0-N --> ProcessoSeletivo
     Atividade -- 1-N --> AlocacaoRecursoHumanoEmAtividade
     Voluntario -- 1-N --> AlocacaoRecursoHumanoEmAtividade
-    ProcessoSeletivo -- 1-N --> AnuncioVaga
     ProcessoSeletivo -- 1-N --> InscricaoEmProcessoSeletivo
     Voluntario -- 1-N --> InscricaoEmProcessoSeletivo
 ```
