@@ -36,7 +36,7 @@ Para cada atividade podemos pensar nos seguintes atributos:
 * Local de trabalho (remoto ou não)
 * Áreas de trabalho normalmente relacionadas ao desempenho deste tipo de atividade
 
-Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de ter mais pessoas desempenhando determinada atividade. Portanto não haveria um modelo (tabela) "vaga". Poderíamos ter sim um modelo "Processo seletivo", relacionado a uma ou mais atividades, sendo que cada atividade poderia gerar mais de um processo seletivo ao longo do tempo. E cada processo seletivo poderia gerar mais de um "anúncio de vaga". Inclusive muitos atributos do anúncio poderiam ser tirados de atributos da atividade (requisitos, áreas de trabalho associadas, o que será feito, etc.).
+Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de ter mais pessoas desempenhando determinada atividade. Portanto não haveria um modelo (tabela) "vaga". Poderíamos ter sim um modelo "Processo seletivo", relacionado a uma ou mais atividades, sendo que cada atividade poderia gerar mais de um processo seletivo ao longo do tempo. Inclusive muitos atributos do processo seletivo poderiam ser tirados de atributos da atividade (requisitos, áreas de trabalho associadas, o que será feito, etc.). Um detalhe a ser observado aqui é que numa grande empresa pode-se imaginar um grande processo seletivo envolvendo várias vagas, mas aqui o processo seletivo está sendo pensado como algo "por vaga". Ou seja, se uma entidade quiser selecionar candidatos para várias vagas, deverá abrir um processo seletivo para cada uma.
 
 ### Modelo de dados
 
@@ -53,7 +53,6 @@ Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de te
     Voluntario -- 1-N --> AlocacaoRecursoHumanoEmAtividade
     ProcessoSeletivo -- 1-N --> AnuncioVaga
     ProcessoSeletivo -- 1-N --> InscricaoEmProcessoSeletivo
-    AnuncioVaga -- 0-N --> InscricaoEmProcessoSeletivo
     Voluntario -- 1-N --> InscricaoEmProcessoSeletivo
 ```
 
@@ -80,6 +79,9 @@ Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de te
     aberto_a_inscricoes -- seleção realizada sem data limite --> concluído;
     aguardando_selecao ---> cancelado;
 ```
+
+Dúvida: faz sentido incluir o estado "Pausado" em processo seletivo?
+
 Rascunhos de modelos:
 
 ```
