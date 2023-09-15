@@ -49,10 +49,13 @@ Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de te
     Atividade -- 1-N --> AreaDeTrabalhoDeAtividade;
     AreaTrabalho -- 1-N --> AreaDeTrabalhoDeAtividade;
     Atividade -- 0-N --> ProcessoSeletivo
+    ProcessoSeletivo -- 1-N --> EtapaPrevistaEmProcessoSeletivo
     Atividade -- 1-N --> AlocacaoRecursoHumanoEmAtividade
     Voluntario -- 1-N --> AlocacaoRecursoHumanoEmAtividade
-    ProcessoSeletivo -- 1-N --> InscricaoEmProcessoSeletivo
-    Voluntario -- 1-N --> InscricaoEmProcessoSeletivo
+    ProcessoSeletivo -- 1-N --> ParticipacaoEmProcessoSeletivo
+    Voluntario -- 1-N --> ParticipacaoEmProcessoSeletivo
+    ParticipacaoEmProcessoSeletivo -- 1-N --> ParticipacaoEmEtapaDeProcessoSeletivo
+    EtapaPrevistaEmProcessoSeletivo -- 1-N --> ParticipacaoEmEtapaDeProcessoSeletivo
 ```
 
 ### Máquina de estados de processo seletivo
