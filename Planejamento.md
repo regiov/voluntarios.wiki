@@ -114,11 +114,12 @@ E se algum dia quisermos possibilitar projetos envolvendo mais de uma entidade??
 
 ### Etapas de implementação
 
-* Criar novo branch aqui no repositório principal para trabalhar nesse conjunto grande de alterações.
+* <s>Criar novo branch aqui no repositório principal para trabalhar nesse conjunto grande de alterações.</s>
 * Criar um novo item no menu lateral interno da entidade chamado "Iniciativas" (ou projetos), com página própria exibindo uma lista de iniciativas cadastradas e com possibilidade de cadastro, edição e remoção de iniciativas (procurar seguir mesmo estilo do menu "termos de adesão").
 * Permitir o cadastramento de atividades em cada projeto. Pensar na melhor forma de fazer isso... (possibilidade de usar o mermaid, assim como o github, para ter uma visão de diagrama das atividades).
 * Criar um novo item no menu lateral interno da entidade chamado "Processos seletivos", com página própria exibindo uma lista de processos seletivos cadastrados e com possibilidade de cadastro, edição e remoção de processos seletivos (procurar seguir mesmo estilo do menu "termos de adesão").
-* Permitir o cadastramento de anúncios de vaga em cada processo seletivo. Pensar na melhor forma de fazer isso...
+* Criar um novo item no menu lateral interno dos voluntários chamado "Processos seletivos", com página própria exibindo uma lista de processos em que o voluntário se inscreveu.
+* Alterar página da entidade para exibir processos seletivos em aberto.
 * Pensar na melhor forma de gerenciar as inscrições em processos seletivos.
-* Criar nova página para buscar vagas no menu principal "Voluntários", permitindo que voluntários se inscrevam nelas.
+* Criar nova página para buscar processos seletivos no menu principal "Voluntários", permitindo que voluntários se inscrevam neles.
 * ...
