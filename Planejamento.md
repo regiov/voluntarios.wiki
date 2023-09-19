@@ -38,6 +38,8 @@ Para cada atividade podemos pensar nos seguintes atributos:
 
 Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de ter mais pessoas desempenhando determinada atividade. Portanto não haveria um modelo (tabela) "vaga". Poderíamos ter sim um modelo "Processo seletivo", relacionado a uma ou mais atividades, sendo que cada atividade poderia gerar mais de um processo seletivo ao longo do tempo. Inclusive muitos atributos do processo seletivo poderiam ser tirados de atributos da atividade (requisitos, áreas de trabalho associadas, o que será feito, etc.). Um detalhe a ser observado aqui é que numa grande empresa pode-se imaginar um grande processo seletivo envolvendo várias vagas, mas aqui o processo seletivo está sendo pensado como algo "por vaga". Ou seja, se uma entidade quiser selecionar candidatos para várias vagas, deverá abrir um processo seletivo para cada uma.
 
+Entretanto, para não complicar demasiadamente o desenvolvimento e também não exigir que as entidades façam todo um planejamento de atividades para poder divulgar uma vaga de trabalho voluntário, cada processo seletivo também poderia ser criado sem vínculo com um contexto de atividades relacionadas. Ou seja, tanto as iniciativas/atividades quanto os processos seletivos podem ter menus independentes no sistema, com vínculo opcional entre eles no futuro.
+
 ### Modelo de dados
 
 ```mermaid
@@ -58,7 +60,13 @@ Neste contexto, o que seria uma "vaga"? A vaga nasceria de uma necessidade de te
     EtapaPrevistaEmProcessoSeletivo -- 1-N --> ParticipacaoEmEtapaDeProcessoSeletivo
 ```
 
-### Máquina de estados de processo seletivo
+### Processos seletivos
+
+Os atributos de processos seletivos devem ser suficientes para produzir um anúncio de vaga. Por outro lado, boa parte do gerenciamento do processo seletivo se dará por meio das etapas no processo seletivo. Estas em princípio não precisam aparecer para os voluntários (?). Uma questão importante é que uma entidade pode optar por gerenciar todo o processo seletivo fora do sistema - principalmente considerando que as vagas podem ser divulgadas em outros lugares, com inscrições chegando também de outros lugares. 
+
+Há que se considerar também que a única forma de medirmos o interesse em determinado processo seletivo é computando as inscrições. Assim, podemos pensar em não permitir links na descrição do processo seletivo, uma vez que os mesmos podem ser melhor especificados em etapas do processo seletivo.
+
+#### Máquina de estados de processo seletivo
 
 ```mermaid
   flowchart TD;
