@@ -92,6 +92,32 @@ Há que se considerar também que a única forma de medirmos o interesse em dete
 
 Dúvida: faz sentido incluir o estado "Pausado" em processo seletivo?
 
+#### Etapas de processo seletivo
+
+Ao cadastrar um processo seletivo, podemos pensar em exigir que ao menos uma etapa seja especificada, de forma que a entidade pelo menos envie um comunicado aos participantes explicando como será o processo seletivo. Por outro lado, se desejar, a entidade pode também configurar várias etapas dentro de um mesmo processo seletivo. Seguem alguns exemplos de como as entidades conduzem o processo seletivo de voluntários de acordo com as respostas a um formulário enviado a elas em setembro de 2023:
+
+* Solicitamos o preenchimento de um formulário e fazemos a seleção com base nas respostas (2 respostas).
+* São selecionados em uma entrevista com avaliação das habilidades.
+* Pedimos para ir conversar conosco e depois solicitamos o preenchimento de um formulário e fazemos a seleção com base nas respostas.
+* Simplesmente chamamos todos os candidatos para apresentar e descrever o trabalho, e depois distribuímos as tarefas aos interessados.
+* Preenchimento de ficha cadastral, agendamento de reunião coletiva para explicar o trabalho e formalizar o termo de cooperação voluntária.
+* Fazemos uma pré-seleção com entrevista online (e-mail ou whats), depois agendamos uma conversa com a Diretoria da ONG e, dependendo do voluntário, com o gestor que será responsável pela supervisão.
+* Preenchimento da ficha de cadastro, seguido de entrevista.
+* Primeiro é feita uma pré-seleção com base nos currículos, e depois é feita uma entrevista com os candidatos selecionados.
+* Solicitamos o preenchimento de um formulário e fazemos a seleção com base nas respostas e nos currículos, depois é feita uma entrevista com os candidatos selecionados.
+* A primeira orientação é que venham conhecer a instituição e conversar com a administração. A partir desse contato, havendo de fato interesse por parte da pessoa, é feito um contrato e, aos poucos, a pessoa vai sendo integrada à instituição no desenvolvimento dos serviços propostos.
+* Primeiro abrimos um formulário para inscrições de qualquer pessoa, independente da formação e experiência. Após esse processo de preenchimento, marcamos uma entrevista para conhecer a pessoa melhor e nesse momento, é feita uma avaliação da pessoa com opinião de 2 entrevistadores com base nas suas respostas da entrevista.
+* Preenchimento de formulário fica disponível durante pequeno período que costuma ser de 3 dias. Sempre recebemos uma quantidade maior de inscritos se comparado a quantidade de vagas. O primeiro passo eu realizo pesquisas criminais de todos os inscritos. Excluo todas as pessoas com históricos negativos, seja por agressão, furto/roubo, ameaças, etc. Como estarei colocando voluntários dentro da casa dos outros (hospitais) onde não estarei acompanhando in loco, dou preferência para as pessoas que não possuem histórico criminais. O segundo passo eu procuro saber quem entre os inscritos são indicações de voluntários da ativa. Alguns voluntários sempre indicam familiares e amigos. O terceiro passo eu leio todas as respostas e busco aquelas em que a pessoas demonstraram real interesse nas ações. Em determinadas perguntas algumas pessoas só respondem com sim ou não. Dou preferência para aquelas que demonstram seu ponto de vista, demonstrando interesse em responder de acordo com aquilo que elas acreditam. O quarto passo é verificar a disponibilidade de acordo com a data das ações. Por exemplo, se estamos procurando por pessoas que tenham disponibilidade em realizar ações às tardes das terças, damos preferência para as pessoas que possuem esta disponibilidade.
+* Uma pré seleção via CV. Depois de acordo com a expertise dos candidatos, fazemos convite pra que ele visite o setor. Por fim formalizamos o convite e acertos finais.
+* Abrimos a inscrição,  selecionamos os candidatos que melhor assemelham se ao perfil e convocamos para uma entrevista.
+
+Por hora a ideia é ter os seguintes tipos de etapa em processo seletivo:
+
+##### Comunicado
+##### Entrevista
+##### Formulário
+##### Triagem
+
 Rascunhos de modelos:
 
 ```
@@ -106,17 +132,9 @@ Rascunhos de modelos:
         # incluir noção de área/departamento de entidade? (Ex: iniciativas da área de TI, comunicação, etc.) Pensar melhor nisso..
 ```
 
-### Dúvidas
-
-Quais seriam os modelos ou etapas seguintes à inscrição em processo seletivo? O que o sistema poderia oferecer para gerenciar a seleção de candidatos?
-
-Existe API do Google para poder vincular formulário de seleção a um anúncio de vaga?
-
-E agora ativando o "modo viagem":
+### Questões para se pensar no futuro
 
 E se algum dia quiserem usar uma ferramenta como essa mesclando trabalho voluntário com trabalho remunerado? Será que deveríamos associar a "alocação de recurso humano em atividade" com usuário ao invés de voluntário? Ou seria melhor manter assim, bastando que a pessoa remunerada cadastre um perfil de voluntário no sistema?
-
-"Modo viagem turbo++":
 
 E se algum dia quisermos possibilitar projetos envolvendo mais de uma entidade??
 
