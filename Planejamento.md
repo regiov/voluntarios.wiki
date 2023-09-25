@@ -96,7 +96,7 @@ Dúvida: faz sentido incluir o estado "Pausado" em processo seletivo?
 
 Ao cadastrar um processo seletivo, podemos pensar em exigir que ao menos uma etapa seja especificada, de forma que a entidade pelo menos envie um comunicado aos participantes explicando como será o processo seletivo. Por outro lado, se desejar, a entidade pode também configurar várias etapas dentro de um mesmo processo seletivo. Seguem alguns exemplos de como as entidades conduzem o processo seletivo de voluntários de acordo com as respostas a um formulário enviado a elas em setembro de 2023:
 
-* Solicitamos o preenchimento de um formulário e fazemos a seleção com base nas respostas (2 respostas).
+* Solicitamos o preenchimento de um formulário e fazemos a seleção com base nas respostas (duas entidades responderam assim).
 * São selecionados em uma entrevista com avaliação das habilidades.
 * Pedimos para ir conversar conosco e depois solicitamos o preenchimento de um formulário e fazemos a seleção com base nas respostas.
 * Simplesmente chamamos todos os candidatos para apresentar e descrever o trabalho, e depois distribuímos as tarefas aos interessados.
