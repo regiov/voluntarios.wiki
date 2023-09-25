@@ -114,6 +114,17 @@ Ao cadastrar um processo seletivo, podemos pensar em exigir que ao menos uma eta
 Por hora a ideia é ter os seguintes tipos de etapa em processo seletivo:
 
 ##### Comunicado
+
+Trata-se apenas do envio de uma mensagem aos candidatos, seja para informar como será feito o processo seletivo, seja para solicitar a leitura ou visualização de conteúdos informativos, seja para agradecer a participação no processo seletivo.
+
+Atributos envolvidos na configuração da etapa: mensagem
+
+Atributos envolvidos na participação da etapa: realizada_em (data de envio da mensagem), abriu_mensagem
+
+Num primeiro momento faremos o envio das mensagens por e-mail. Futuramente podemos utilizar nosso sistema próprio interno de mensagens a ser implementado. A detecção de abertura de mensagem pode ser feita da mesma forma que fazemos na recepção de entidades, com link customizado para imagem do logotipo do Voluntários (funcionará somente quando o leitor de e-mail carregar imagens) ou podemos incluir link explícito solicitando que seja clicado para indicar que a mensagem foi recebida e lida. Não trabalharemos com arquivos anexos - as entidades podem fazer upload de arquivos na nuvem e incluir links para eles.
+
+Dúvidas: como lidar com mensagens não entregues? (endereços que não existem mais, caixas postais cheias...)
+
 ##### Entrevista
 ##### Formulário
 ##### Triagem
