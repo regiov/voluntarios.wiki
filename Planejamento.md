@@ -123,13 +123,20 @@ Atributos envolvidos na participação da etapa: realizada_em (data de envio da 
 
 Num primeiro momento faremos o envio das mensagens por e-mail. Futuramente podemos utilizar nosso sistema próprio interno de mensagens a ser implementado. A detecção de abertura de mensagem pode ser feita da mesma forma que fazemos na recepção de entidades, com link customizado para imagem do logotipo do Voluntários (funcionará somente quando o leitor de e-mail carregar imagens) ou podemos incluir link explícito solicitando que seja clicado para indicar que a mensagem foi recebida e lida. Não trabalharemos com arquivos anexos - as entidades podem fazer upload de arquivos na nuvem e incluir links para eles.
 
-Dúvidas: como lidar com mensagens não entregues? (endereços que não existem mais, caixas postais cheias...)
+Dúvidas: 1) como lidar com mensagens não entregues? (endereços que não existem mais, caixas postais cheias...) 2) oferecemos ou não a possibilidade de especificar o atributo "link" para que a entidade também consiga rastrear o clique em links de conteúdo na mensagem?
+
+##### Formulário
+
+Trata-se na verdade de um comunicado que inclui link para preenchimento de um formulário. Se o formulário for do Google, podemos usar a API para detectar o preenchimento.
+
+Atributos envolvidos na configuração da etapa: mensagem, link
+
+Atributos envolvidos na participação da etapa: realizada_em (data de envio da mensagem), abriu_mensagem, clicou_no_link, link_resposta (quando o formulário for do Google e a gente conseguir obter o link da resposta via API)
 
 ##### Entrevista
-##### Formulário
 ##### Triagem
 
-Rascunhos de modelos:
+#### Rascunhos de modelos
 
 ```
     class Iniciativa(models.Model):
