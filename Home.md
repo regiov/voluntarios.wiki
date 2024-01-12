@@ -7,3 +7,5 @@ Wiki do Voluntários
 ### [Sobre as entidades](Sobre-as-entidades)
 
 ### [Login por redes sociais](Login-por-redes-sociais)
+
+### [Redirecionamento em links que exigem cadastro](Redirecionamento-em-links-que-exigem-cadastro)
