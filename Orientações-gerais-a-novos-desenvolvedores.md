@@ -15,6 +15,10 @@ Até maio de 2022 apenas um desenvolvedor havia escrito todo o código do site.
 * Crie um "pull request" a partir do seu branch para que ele seja avaliado e posteriormente incorporado ao projeto principal.
 * Ao iniciar novos ciclos de desenvolvimento, retorne ao branch principal, incorpore eventuais alterações que outros desenvolvedores tenham feito, crie um novo branch para as novas alterações e repita a última sequência de procedimentos acima.
 
+### O que fazer
+
+Consulte a lista de pendências (issues) em aberto. Várias delas estão classificadas quanto ao nível de dificuldade. Se tiver pouca experiência, escolha alguma de nível fácil. Se tiver dúvidas para escolher, peça uma sugestão aos outros desenvolvedores. Quando fizer a escolha, adicione um comentário na issue em questão (pode ser simplesmente "vou fazer essa em tempo recorde!"), pois ao comentar podemos atribuir a issue a você. Observe que se você optar por trabalhar em alguma issue secretamente para não se comprometer, caso mais alguém decida fazer a mesma coisa teremos algum grau de sobreposição de trabalho, desperdiçando tempo e energia valiosos com tanto a ser feito.
+
 ## Padronização do código
 
 Até o momento não foi seguida nenhuma padronização para código em Python, o que não impede de adotarmos uma quando acharmos necessário, como a [PEP8](https://peps.python.org/pep-0008/). O estilo usado até aqui foi de indentar sempre com 4 espaços (sem TAB) e de priorizar o português em nomes de variáveis, funções, classes e atributos, visando facilitar a compreensão por colaboradores que não sejam fluentes na língua inglesa.
