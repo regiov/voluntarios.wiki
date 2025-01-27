@@ -8,4 +8,6 @@ Wiki do Voluntários
 
 ### [Login por redes sociais](Login-por-redes-sociais)
 
+### [Paginação](Paginação)
+
 ### [Redirecionamento em links que exigem cadastro](Redirecionamento-em-links-que-exigem-cadastro)
