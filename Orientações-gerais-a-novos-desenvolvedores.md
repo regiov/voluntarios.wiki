@@ -68,3 +68,11 @@ Para ter acesso a todas as funcionalidades do site em ambiente de desenvolviment
     u.save()
 ```
 
+#### Como atribuir permissões adicionais a um usuário via interface administrativa
+
+1. Certifique-se de conseguir acessar a interface administrativa. Caso tenha configurado MY_ADMIN_PREFIX em local_settings.py, utilize essa configuração para compor o link da interface administrativa. Ex: http://127.0.0.1:8000/adm
+
+2. Ao entrar na interface administrativa, clique em usuários, localize seu usuário e atribua a ele permissão de "revisor de entidades" e outras se necessário.
+
+
+
