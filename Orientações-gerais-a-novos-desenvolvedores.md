@@ -4,7 +4,7 @@ O site voluntarios.com.br foi criado sem pretensão de ter seu código reutiliza
 
 Espera-se portanto que os desenvolvedores voluntários que queiram ajudar sejam majoritariamente brasileiros, não necessariamente fluentes na língua inglesa, e muitas vezes com pouca ou nenhuma experiência profissional.
 
-Até maio de 2022 apenas um desenvolvedor havia escrito todo o código do site.
+Até maio de 2022 apenas um desenvolvedor havia escrito todo o código do site. A partir daí vários outros desenvolvedores já contribuíram com código.
 
 ## Como contribuir com código
 
@@ -17,7 +17,7 @@ Até maio de 2022 apenas um desenvolvedor havia escrito todo o código do site.
 
 ### O que fazer
 
-Consulte a lista de pendências (issues) em aberto. Várias delas estão classificadas quanto ao nível de dificuldade. Se tiver pouca experiência, escolha alguma de nível fácil. Se tiver dúvidas para escolher, peça uma sugestão aos outros desenvolvedores. Quando fizer a escolha, adicione um comentário na issue em questão (pode ser simplesmente "vou fazer essa em tempo recorde!"), pois ao comentar podemos atribuir a issue a você. Observe que se você optar por trabalhar em alguma issue secretamente para não se comprometer, caso mais alguém decida fazer a mesma coisa teremos algum grau de sobreposição de trabalho, desperdiçando tempo e energia valiosos com tanto a ser feito.
+Consulte a lista de pendências ([issues](https://github.com/regiov/voluntarios/issues)) em aberto. Várias delas estão classificadas quanto ao nível de dificuldade. Se tiver pouca experiência, escolha alguma de nível fácil. Se tiver dúvidas para escolher, peça uma sugestão aos outros desenvolvedores. Quando fizer a escolha, adicione um comentário na issue em questão (pode ser simplesmente "vou fazer essa em tempo recorde!"), pois ao comentar podemos atribuir a issue a você. Observe que se você optar por trabalhar em alguma issue secretamente para não se comprometer, caso mais alguém decida fazer a mesma coisa teremos algum grau de sobreposição de trabalho, desperdiçando tempo e energia valiosos com tanto a ser feito.
 
 ## Padronização do código
 
