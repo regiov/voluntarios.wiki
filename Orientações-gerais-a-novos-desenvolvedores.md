@@ -39,7 +39,7 @@ Todos os arquivos de estilos usados no site possuem uma versão como parte do no
 
 Recentemente foram criados alguns testes unitários, mas sua cobertura ainda é bastante limitada. Essa é uma tarefa em que precisamos de bastante ajuda, e é uma boa oportunidade de se familiarizar com todo o código e funcionalidade do site.
 
-### Preparando o ambiente de desenvolvimento
+## Preparando o ambiente de desenvolvimento
 
 Para ter acesso a todas as funcionalidades do site em ambiente de desenvolvimento, você irá precisar:
 
@@ -48,7 +48,7 @@ Para ter acesso a todas as funcionalidades do site em ambiente de desenvolviment
 * Cadastrar um perfil de voluntário, para ter acesso às funcionalidades exclusivas de voluntários.
 * Cadastrar uma entidade, para poder ter acesso às funcionalidades exclusivas das entidades.
 
-#### Como cadastrar um superusuário da equipe do Voluntários
+### Como cadastrar um superusuário da equipe do Voluntários
 
 1. Coloque o site pra rodar em ambiente de teste:
 ```
@@ -67,13 +67,13 @@ Para ter acesso a todas as funcionalidades do site em ambiente de desenvolviment
     u.is_superuser = True
     u.save()
 ```
-#### Como atribuir permissões adicionais a um usuário via interface administrativa
+### Como atribuir permissões adicionais a um usuário via interface administrativa
 
 1. Certifique-se de conseguir acessar a interface administrativa. Caso tenha configurado MY_ADMIN_PREFIX em local_settings.py, utilize essa configuração para compor o link da interface administrativa. Ex: http://127.0.0.1:8000/adm
 
 2. Ao entrar na interface administrativa, clique em usuários, localize seu usuário e atribua a ele permissão de "revisor de entidades" e outras, se necessário.
 
-#### Como cadastrar um perfil de voluntário
+### Como cadastrar um perfil de voluntário
 
 Qualquer usuário cadastrado no site pode tanto ter um perfil de voluntário quanto gerenciar entidades. Faça as duas coisas com o seu usuário para ter acesso a tudo.
 
@@ -81,7 +81,7 @@ Qualquer usuário cadastrado no site pode tanto ter um perfil de voluntário qua
 
 2. Aprove-se como voluntário: quando o usuário é parte da equipe do site (is_staff) aparece um menu "Adm" com a opção "Painel de controle". Clique nessa opção e em seguida clique na quantidade de voluntários aguardando revisão. Aprove seu novo perfil.
 
-#### Como cadastrar uma entidade
+### Como cadastrar uma entidade
 
 1. Utilize o menu "Entidades" / "Cadastre sua entidade". Use como email da entidade um email que você tenha acesso - pode ser o mesmo email do seu usuário. Após cadastrar, acesse sua caixa postal e confirme o email da entidade.
 
