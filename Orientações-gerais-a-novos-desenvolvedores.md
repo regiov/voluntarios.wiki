@@ -67,12 +67,17 @@ Para ter acesso a todas as funcionalidades do site em ambiente de desenvolviment
     u.is_superuser = True
     u.save()
 ```
-
 #### Como atribuir permissões adicionais a um usuário via interface administrativa
 
 1. Certifique-se de conseguir acessar a interface administrativa. Caso tenha configurado MY_ADMIN_PREFIX em local_settings.py, utilize essa configuração para compor o link da interface administrativa. Ex: http://127.0.0.1:8000/adm
 
-2. Ao entrar na interface administrativa, clique em usuários, localize seu usuário e atribua a ele permissão de "revisor de entidades" e outras se necessário.
+2. Ao entrar na interface administrativa, clique em usuários, localize seu usuário e atribua a ele permissão de "revisor de entidades" e outras, se necessário.
 
+#### Como cadastrar um perfil de voluntário
 
+Qualquer usuário cadastrado no site pode tanto ter um perfil de voluntário quanto gerenciar entidades. Faça as duas coisas com o seu usuário para ter acesso a tudo.
+
+1. Utilize o menu "Voluntários" / "Cadastre-se como voluntário", ou clique no seu nome no canto superior direito e depois em "Perfil de voluntário". Preencha os dados e submeta.
+
+2. Aprove-se como voluntário: quando o usuário é parte da equipe do site (is_staff) aparece um menu "adm" com a opção "Painel de controle". Clique nessa opção e em seguida clique na quantidade de voluntários aguardando revisão. Aprove seu novo perfil.
 
