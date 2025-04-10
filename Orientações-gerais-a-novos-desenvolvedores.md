@@ -87,4 +87,8 @@ Qualquer usuário cadastrado no site pode tanto ter um perfil de voluntário qua
 
 2. Em seguida aprove essa entidade no menu "Adm" / "Painel de controle" clicando na quantidade de entidades aguardando revisão.
 
+Pronto. Com essas etapas você terá acesso a todas as funcionalidades do site através de um único usuário. Além disso, é recomendável gerar alguns voluntários e entidades de teste para não ter que ficar criando tudo manualmente:
 
+```
+    python3 manage.py gerar_registros --num-voluntarios X --num-entidades Y
+```
