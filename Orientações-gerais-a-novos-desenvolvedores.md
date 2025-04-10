@@ -77,7 +77,14 @@ Para ter acesso a todas as funcionalidades do site em ambiente de desenvolviment
 
 Qualquer usuário cadastrado no site pode tanto ter um perfil de voluntário quanto gerenciar entidades. Faça as duas coisas com o seu usuário para ter acesso a tudo.
 
-1. Utilize o menu "Voluntários" / "Cadastre-se como voluntário", ou clique no seu nome no canto superior direito e depois em "Perfil de voluntário". Preencha os dados e submeta.
+1. Utilize o menu "Voluntários" / "Cadastre-se como voluntário", ou clique no seu nome no canto superior direito e depois em "Perfil de voluntário". Preencha os dados e submeta. Seu perfil precisará ser aprovado na próxima etapa.
 
-2. Aprove-se como voluntário: quando o usuário é parte da equipe do site (is_staff) aparece um menu "adm" com a opção "Painel de controle". Clique nessa opção e em seguida clique na quantidade de voluntários aguardando revisão. Aprove seu novo perfil.
+2. Aprove-se como voluntário: quando o usuário é parte da equipe do site (is_staff) aparece um menu "Adm" com a opção "Painel de controle". Clique nessa opção e em seguida clique na quantidade de voluntários aguardando revisão. Aprove seu novo perfil.
+
+#### Como cadastrar uma entidade
+
+1. Utilize o menu "Entidades" / "Cadastre sua entidade". Use como email da entidade um email que você tenha acesso - pode ser o mesmo email do seu usuário. Após cadastrar, acesse sua caixa postal e confirme o email da entidade.
+
+2. Em seguida aprove essa entidade no menu "Adm" / "Painel de controle" clicando na quantidade de entidades aguardando revisão.
+
 
