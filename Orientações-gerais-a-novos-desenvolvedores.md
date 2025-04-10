@@ -35,7 +35,36 @@ Como não há mais de uma instância em produção do site, nunca houve a preocu
 
 Todos os arquivos de estilos usados no site possuem uma versão como parte do nome. Sempre que for necessário alterar qualquer coisa em algum desses arquivos, faça uma cópia dele, altere o que for necessário, e mude o nome para uma nova versão. Essa estratégia visa forçar os navegadores a sempre usar a versão mais atual de estilos, evitando que os navegadores continuem usando alguma versão armazenada em cache. Ao criar um novo arquivo, lembre de alterar o respectivo link no template base.
 
-## Testes
+## Testes automatizados
 
 Recentemente foram criados alguns testes unitários, mas sua cobertura ainda é bastante limitada. Essa é uma tarefa em que precisamos de bastante ajuda, e é uma boa oportunidade de se familiarizar com todo o código e funcionalidade do site.
+
+### Preparando o ambiente de desenvolvimento
+
+Para ter acesso a todas as funcionalidades do site em ambiente de desenvolvimento, você irá precisar:
+
+* Cadastrar um usuário, atribuindo a ele as propriedades is_superuser e is_staff, para poder ter acesso à interface administrativa e ao painel de controle, respectivamente.
+* Atribuir a permissão de "revisor de entidades" ao usuário, para que ele consiga aprovar cadastro de entidades.
+* Cadastrar um perfil de voluntário, para ter acesso às funcionalidades exclusivas de voluntários.
+* Cadastrar uma entidade, para poder ter acesso às funcionalidades exclusivas das entidades.
+
+#### Como cadastrar um superusuário da equipe do Voluntários
+
+1. Coloque o site pra rodar em ambiente de teste:
+```
+    python3 manage.py runserver
+```
+2. Cadastre-se como usuário pela interface do site (http://127.0.0.1:8000/), certificando-se do sistema ter enviado para o email que você usou no cadastro a mensagem de confirmação de email. Faça a confirmação.
+
+3. Em seguida torne-se superusuário para poder acessar a interface administrativa e membro da equipe do site para poder acessar o painel de controle:
+```
+    python3 manage.py shell
+```
+```python
+    from vol.models import Usuario
+    u = Usuario.objects.get(email='SEU@EMAIL')
+    u.is_staff = True
+    u.is_superuser = True
+    u.save()
+```
 
