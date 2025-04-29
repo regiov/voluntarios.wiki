@@ -23,6 +23,8 @@ Consulte a lista de pendências ([issues](https://github.com/regiov/voluntarios/
 
 Até o momento não foi seguida nenhuma padronização para código em Python, o que não impede de adotarmos uma quando acharmos necessário, como a [PEP8](https://peps.python.org/pep-0008/). O estilo usado até aqui foi de indentar sempre com 4 espaços (sem TAB) e de priorizar o português em nomes de variáveis, funções, classes e atributos, visando facilitar a compreensão por colaboradores que não sejam fluentes na língua inglesa.
 
+Um ponto muito importante que está inclusive no DNA da linguagem Python é sempre se preocupar em escrever código que seja facilmente compreendido por futuros programadores. Não economizar nos comentários e não remover comentários considerados "óbvios", pois o que é óbvio pra uma pessoa pode não ser para outra. Guido van Rossum, o criador da linguagem Python, dizia lá nos primórdios que "código é mais lido do que escrito", daí a importância em se preocupar com legibilidade. Um bom programador não é aquele que escreve códigos "espertos" 100% focados em eficiência, e que na maioria das vezes acabam sendo difíceis de entender (até mesmo pelo próprio programador quando precisa ler novamente seu código!). Ao programar, pense em quem vai dar manutenção no futuro.
+
 ## Idiomas
 
 Como até o momento o site é voltado apenas para usuários de língua portuguesa, não houve internacionalização do código. Ao usar novos módulos de terceiros, deve-se ter a preocupação de garantir que todo conteúdo novo (mensagens, templates) tenham tradução para o português.
